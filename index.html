@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <h1>Introduction to the Basics of Data Science</h1>
+            <p style="text-align: center; font-size: 1.2em; color: #64748b; margin-bottom: 30px; font-style: italic;">
+                "Data science is not just about data; it's about extracting meaningful insights that drive decisions."
+            </p>
+
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p style="font-size: 1.3em; margin: 30px 0;"><strong>Instructor:</strong> Ibrahim FLEIFEL</p>
+                <p style="font-size: 1.1em; color: #475569;">This presentation is part of the training program of <strong>Xpertbot</strong></p>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <h1>What is Data Science?</h1>
+
+            <p style="font-size: 1.3em; line-height: 1.8; margin-bottom: 40px;">
+                Data Science is an <strong>interdisciplinary field</strong> that combines statistics, mathematics, programming,
+                and domain expertise to extract valuable insights and knowledge from structured and unstructured data.
+            </p>
+
+            <h2>Key Components of Data Science</h2>
+            <ul style="font-size: 1.2em; line-height: 2;">
+                <li><strong>Statistics & Mathematics:</strong> Foundation for analyzing patterns and relationships</li>
+                <li><strong>Programming:</strong> Tools like Python and R to process and analyze data</li>
+                <li><strong>Domain Knowledge:</strong> Understanding the context and business problems</li>
+                <li><strong>Data Visualization:</strong> Communicating insights effectively</li>
+                <li><strong>Machine Learning:</strong> Building predictive models and automating decisions</li>
+            </ul>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <h1>The Potential of Data Science</h1>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>🏥 Healthcare</h4>
+                    <p>Predicting diseases, personalizing treatment plans, and improving patient outcomes through data-driven insights.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>💰 Finance</h4>
+                    <p>Fraud detection, risk assessment, algorithmic trading, and customer behavior analysis for better financial decisions.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🛒 E-Commerce</h4>
+                    <p>Personalized recommendations, inventory optimization, and customer segmentation to enhance shopping experiences.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🚗 Transportation</h4>
+                    <p>Route optimization, autonomous vehicles, and predictive maintenance to revolutionize mobility.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🎬 Entertainment</h4>
+                    <p>Content recommendations, audience analytics, and personalized user experiences on streaming platforms.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🌍 Climate & Energy</h4>
+                    <p>Climate modeling, renewable energy optimization, and environmental monitoring for sustainability.</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; margin-top: 40px; color: #306998; font-weight: bold;">
+                Data Science is transforming every industry and creating unprecedented opportunities!
+            </p>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <h1>Data Roles: Key Differences</h1>
+
+            <div style="margin: 40px 0;">
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #4B8BBE; margin-bottom: 30px;">
+                    <h3 style="margin-top: 0; color: #4B8BBE;">📊 Data Analyst <span style="background: #e0f2fe; color: #0369a1; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Entry Level</span></h3>
+                    <p style="font-size: 1.2em; margin-bottom: 15px;"><strong>Focus:</strong> Analyzing historical data to answer business questions and create reports</p>
+                    <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Key Skills:</strong></p>
+                    <ul style="font-size: 1.1em;">
+                        <li>SQL and database querying</li>
+                        <li>Data visualization tools (Tableau, Power BI)</li>
+                        <li>Excel and spreadsheet analysis</li>
+                        <li>Basic statistics and business intelligence</li>
+                    </ul>
+                    <p style="font-size: 1.1em;"><strong>Example Tasks:</strong> Creating dashboards, generating reports, analyzing sales trends, A/B testing</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #FFD43B; margin-bottom: 30px;">
+                    <h3 style="margin-top: 0; color: #306998;">🔧 Data Engineer <span style="background: #fef3c7; color: #92400e; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Intermediate</span></h3>
+                    <p style="font-size: 1.2em; margin-bottom: 15px;"><strong>Focus:</strong> Building and maintaining data infrastructure and pipelines</p>
+                    <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Key Skills:</strong></p>
+                    <ul style="font-size: 1.1em;">
+                        <li>Database design and management (SQL & NoSQL)</li>
+                        <li>ETL (Extract, Transform, Load) processes</li>
+                        <li>Big data tools (Hadoop, Spark, Kafka)</li>
+                        <li>Cloud platforms (AWS, Azure, GCP)</li>
+                    </ul>
+                    <p style="font-size: 1.1em;"><strong>Example Tasks:</strong> Building data pipelines, optimizing database performance, data warehousing</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #306998; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #306998;">👨‍🔬 Data Scientist <span style="background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Advanced</span></h3>
+                    <p style="font-size: 1.2em; margin-bottom: 15px;"><strong>Focus:</strong> Building predictive models and discovering insights using machine learning</p>
+                    <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Key Skills:</strong></p>
+                    <ul style="font-size: 1.1em;">
+                        <li>Advanced statistics and mathematics</li>
+                        <li>Machine learning algorithms (supervised & unsupervised)</li>
+                        <li>Python/R programming with ML libraries</li>
+                        <li>Feature engineering and model optimization</li>
+                    </ul>
+                    <p style="font-size: 1.1em;"><strong>Example Tasks:</strong> Building recommendation systems, fraud detection models, predictive analytics</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.15em; margin-top: 30px; color: #64748b; font-style: italic;">
+                💡 All three roles work together in the data ecosystem, each playing a crucial part in turning data into value!
+            </p>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide">
+            <h1>More Roles in the Data Science Ecosystem</h1>
+
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; margin: 30px 0;">
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #ec4899;">
+                    <h3 style="margin-top: 0; color: #db2777;">📈 Business Intelligence Analyst <span style="background: #e0f2fe; color: #0369a1; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Entry</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Transforming data into actionable business insights</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> BI tools, business strategy, KPI tracking, stakeholder communication</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #14b8a6;">
+                    <h3 style="margin-top: 0; color: #0d9488;">💡 Product Analyst <span style="background: #e0f2fe; color: #0369a1; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Entry</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Using data to drive product decisions and improvements</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> Product metrics, user behavior analysis, experimentation, product sense</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #06b6d4;">
+                    <h3 style="margin-top: 0; color: #0891b2;">📊 Analytics Engineer <span style="background: #fef3c7; color: #92400e; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Mid</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Building data models and transformations for analytics</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> SQL, dbt, data modeling, version control, analytics workflows</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #6366f1;">
+                    <h3 style="margin-top: 0; color: #4f46e5;">📉 Statistician <span style="background: #fef3c7; color: #92400e; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Mid</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Advanced statistical analysis and experimental design</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> Statistical theory, hypothesis testing, experimental design, R/SAS</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">🤖 Machine Learning Engineer <span style="background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Advanced</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Deploying and scaling ML models in production</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> MLOps, containerization (Docker, Kubernetes), model deployment, API development</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #ef4444;">
+                    <h3 style="margin-top: 0; color: #dc2626;">🛡️ Data Privacy/Governance Specialist <span style="background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Advanced</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Ensuring compliance and data security standards</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> GDPR/regulations, data security, compliance frameworks, risk management</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #f59e0b;">
+                    <h3 style="margin-top: 0; color: #d97706;">🔍 Data Architect <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Senior</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Designing enterprise-level data systems and strategies</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> System architecture, data modeling, governance frameworks, enterprise solutions</p>
+                </div>
+
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">🧠 AI Research Scientist <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 10px; border-radius: 15px; font-size: 0.7em; margin-left: 10px;">Senior</span></h3>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Focus:</strong> Developing new algorithms and advancing AI research</p>
+                    <p style="font-size: 1em;"><strong>Key Skills:</strong> Deep learning, research methodologies, academic publishing, cutting-edge AI techniques</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.1em; margin-top: 30px; color: #306998; font-weight: bold;">
+                🌟 The data ecosystem is diverse and constantly evolving with new specialized roles!
+            </p>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="slide">
+            <h1>The History of Data Science</h1>
+
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                From punch cards to AI - Understanding how we arrived at the data revolution
+            </p>
+
+            <div style="margin: 30px 0;">
+                <div style="display: flex; gap: 20px; margin-bottom: 25px; align-items: flex-start;">
+                    <div style="background: #306998; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">1960s-1970s</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #306998;">📊 Statistics & Database Era</h3>
+                        <p style="font-size: 1.1em;">Before "Data Science" existed, statisticians analyzed data manually. Relational databases emerged (Edgar Codd, 1970). Focus on <strong>data storage and basic statistical analysis</strong>.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 25px; align-items: flex-start;">
+                    <div style="background: #4B8BBE; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">1980s-1990s</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #4B8BBE;">💾 Birth of Data Mining</h3>
+                        <p style="font-size: 1.1em;">Term <strong>"Data Mining"</strong> emerged. Business Intelligence tools developed. Companies started collecting digital data. Machine Learning foundations laid (neural networks research).</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 25px; align-items: flex-start;">
+                    <div style="background: #FFD43B; color: #1e293b; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">1997-2001</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #306998;">🎯 "Data Science" Term Coined</h3>
+                        <p style="font-size: 1.1em;"><strong>Jeff Wu (1997)</strong> proposed "Data Science" replacing "Statistics". <strong>William S. Cleveland (2001)</strong> published plans for Data Science discipline. The term begins to gain traction.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 25px; align-items: flex-start;">
+                    <div style="background: #10b981; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">2005-2010</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #059669;">🚀 Big Data Revolution</h3>
+                        <p style="font-size: 1.1em;"><strong>Hadoop (2006)</strong> enables massive data processing. Social media explosion creates unprecedented data volumes. Cloud computing emerges. "Data Scientist" becomes the sexiest job.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 25px; align-items: flex-start;">
+                    <div style="background: #8b5cf6; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">2012-2018</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #7c3aed;">🧠 AI & Deep Learning Boom</h3>
+                        <p style="font-size: 1.1em;"><strong>Deep Learning breakthrough</strong> (ImageNet 2012). TensorFlow, PyTorch released. Data Science bootcamps proliferate. Every company wants data scientists.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 20px; align-items: flex-start;">
+                    <div style="background: #ef4444; color: white; padding: 8px 16px; border-radius: 8px; font-weight: bold; min-width: 120px; text-align: center;">2020-2025</div>
+                    <div style="flex: 1;">
+                        <h3 style="margin-top: 0; color: #dc2626;">🤖 Modern AI Era</h3>
+                        <p style="font-size: 1.1em;"><strong>Generative AI explosion</strong> (GPT, ChatGPT). AutoML democratizes ML. MLOps becomes critical. Data Privacy regulations (GDPR). AI ethics and responsible AI emerge. <strong>Data Science is now essential to every industry.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.15em; margin-top: 30px; padding: 20px; background: #fef3c7; border-radius: 10px; color: #92400e;">
+                <strong>💡 Why Now?</strong> Exponential data growth + computational power + advanced algorithms + cloud infrastructure = Perfect conditions for Data Science to thrive!
+            </p>
+        </div>
+
+        <!-- Slide 7 -->
+        <div class="slide">
+            <h1>Data Science in Today's Digital World</h1>
+
+            <div style="background: linear-gradient(135deg, #306998 0%, #4B8BBE 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
+                <h3 style="margin-top: 0; color: white;">📱 The Digital Transformation</h3>
+                <p style="font-size: 1.2em; line-height: 1.8;">
+                    Every business today has a <strong>mobile application</strong>, maintains a <strong>digital presence</strong> through e-commerce platforms and social media, and uses <strong>connected devices</strong> (IoT). This creates a massive data ecosystem generating terabytes of information daily.
+                </p>
+                <p style="font-size: 1.15em; margin-top: 20px; background: rgba(255, 255, 255, 0.1); padding: 15px; border-radius: 8px;">
+                    💡 <strong>The Data Scientist's Role:</strong> Combine data analysis skills with business expertise to extract actionable insights that solve real business problems and drive strategic decisions.
+                </p>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 35px;">Real-World Data Science Applications</h2>
+
+            <div style="margin: 30px 0;">
+                <!-- Spotify Example -->
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #10b981; margin-bottom: 30px;">
+                    <h3 style="margin-top: 0; color: #059669;">🎵 Music Streaming (Spotify)</h3>
+                    <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Data Collected:</strong> User listening history, skip rates, playlist creation, time of day, device type, geographic location, search queries</p>
+                    <p style="font-size: 1.15em; margin-bottom: 10px;"><strong>What Data Scientists Do:</strong></p>
+                    <ul style="font-size: 1.1em; line-height: 1.8;">
+                        <li><strong>Personalized Recommendations:</strong> Build ML models analyzing listening patterns to suggest "Discover Weekly" playlists with 80%+ accuracy</li>
+                        <li><strong>Churn Prevention:</strong> Predict users likely to cancel subscriptions and trigger retention campaigns</li>
+                        <li><strong>Content Investment:</strong> Analyze which genres/artists drive engagement to guide licensing deals</li>
+                        <li><strong>Audio Analysis:</strong> Extract features (tempo, mood, energy) to create better radio stations and mixes</li>
+                    </ul>
+                    <p style="font-size: 1.05em; color: #059669; font-weight: bold; margin-top: 15px;">📊 Impact: Increased user engagement by 40%, reduced churn by 25%</p>
+                </div>
+
+                <!-- Amazon Example -->
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #f59e0b; margin-bottom: 30px;">
+                    <h3 style="margin-top: 0; color: #d97706;">🛒 E-Commerce (Amazon)</h3>
+                    <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Data Collected:</strong> Purchase history, browsing behavior, cart abandonment, reviews, search terms, delivery addresses, return patterns</p>
+                    <p style="font-size: 1.15em; margin-bottom: 10px;"><strong>What Data Scientists Do:</strong></p>
+                    <ul style="font-size: 1.1em; line-height: 1.8;">
+                        <li><strong>Product Recommendations:</strong> "Customers who bought X also bought Y" - drives 35% of total revenue</li>
+                        <li><strong>Dynamic Pricing:</strong> Optimize prices in real-time based on demand, competition, inventory levels</li>
+                        <li><strong>Inventory Forecasting:</strong> Predict demand to reduce stockouts and overstock situations</li>
+                        <li><strong>Fraud Detection:</strong> Identify suspicious transactions and fake reviews using anomaly detection</li>
+                        <li><strong>Delivery Optimization:</strong> Route planning and warehouse location based on customer density</li>
+                    </ul>
+                    <p style="font-size: 1.05em; color: #d97706; font-weight: bold; margin-top: 15px;">📊 Impact: $2.7B+ revenue from recommendations alone, 20% cost savings in logistics</p>
+                </div>
+
+                <!-- Fintech Example -->
+                <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #8b5cf6; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">💳 Fintech (PayPal/Stripe/Revolut)</h3>
+                    <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Data Collected:</strong> Transaction patterns, merchant data, user behavior, device fingerprints, location data, spending categories</p>
+                    <p style="font-size: 1.15em; margin-bottom: 10px;"><strong>What Data Scientists Do:</strong></p>
+                    <ul style="font-size: 1.1em; line-height: 1.8;">
+                        <li><strong>Fraud Detection:</strong> Real-time ML models detect fraudulent transactions with 99.9% accuracy in milliseconds</li>
+                        <li><strong>Credit Scoring:</strong> Alternative credit models using transaction behavior for users without credit history</li>
+                        <li><strong>Risk Assessment:</strong> Predict loan default probability and set appropriate interest rates</li>
+                        <li><strong>Money Laundering Detection:</strong> Pattern recognition to identify suspicious transaction chains</li>
+                        <li><strong>Customer Insights:</strong> Spending analysis to provide personalized budgeting recommendations</li>
+                    </ul>
+                    <p style="font-size: 1.05em; color: #7c3aed; font-weight: bold; margin-top: 15px;">📊 Impact: Prevented $1B+ in fraud annually, approved 30% more legitimate loans</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.15em; margin-top: 30px; padding: 20px; background: #dbeafe; border-radius: 10px; color: #1e40af;">
+                <strong>🎯 Key Takeaway:</strong> Data Scientists don't just analyze data - they translate business challenges into data problems, build solutions, and measure real impact!
+            </p>
+        </div>
+
+        <!-- Slide 8 -->
+        <div class="slide">
+            <h1>Life as a Data Analyst</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                Your day-to-day responsibilities, stakeholders, and impact
+            </p>
+
+            <div style="background: linear-gradient(135deg, #4B8BBE 0%, #306998 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 35px;">
+                <h3 style="margin-top: 0; color: white;">🎯 Main Role & Responsibilities</h3>
+                <p style="font-size: 1.2em; line-height: 1.8;">
+                    As a Data Analyst, you are the <strong>bridge between data and business decisions</strong>. You transform raw data into actionable insights, create reports and dashboards, and help stakeholders make informed decisions based on evidence rather than intuition.
+                </p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 35px;">
+                <!-- Daily Tasks -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">📋 Daily Tasks</h3>
+                    <ul style="font-size: 1.1em; line-height: 1.9;">
+                        <li><strong>Data Extraction:</strong> Writing SQL queries to pull data from databases</li>
+                        <li><strong>Data Cleaning:</strong> Handling missing values, duplicates, and inconsistencies</li>
+                        <li><strong>Analysis:</strong> Performing statistical analysis to identify trends and patterns</li>
+                        <li><strong>Visualization:</strong> Creating dashboards in Tableau/Power BI</li>
+                        <li><strong>Reporting:</strong> Preparing weekly/monthly reports for stakeholders</li>
+                        <li><strong>Meetings:</strong> Presenting findings and collaborating with teams</li>
+                        <li><strong>Ad-hoc Requests:</strong> Answering urgent business questions</li>
+                    </ul>
+                </div>
+
+                <!-- Reporting Structure -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">👥 Reporting Structure</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>You typically report to:</strong></p>
+                    <ul style="font-size: 1.1em; line-height: 1.9;">
+                        <li><strong>Analytics Manager</strong> / Data Analytics Lead</li>
+                        <li><strong>Business Intelligence Manager</strong></li>
+                        <li><strong>Head of Data</strong> / Chief Data Officer</li>
+                        <li>Sometimes: <strong>Product Manager</strong> or <strong>Marketing Director</strong></li>
+                    </ul>
+                    <p style="font-size: 1.1em; margin-top: 20px;"><strong>You work closely with:</strong></p>
+                    <ul style="font-size: 1.1em; line-height: 1.9;">
+                        <li>Marketing, Sales, Product teams</li>
+                        <li>Finance & Operations departments</li>
+                        <li>Data Engineers & Data Scientists</li>
+                        <li>C-level executives (for presentations)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Real Examples -->
+            <h2 style="margin-bottom: 25px;">📌 Real-World Examples</h2>
+
+            <div style="margin-bottom: 25px;">
+                <div style="background: #fef3c7; padding: 25px; border-radius: 12px; border-left: 5px solid #f59e0b; margin-bottom: 20px;">
+                    <h4 style="margin-top: 0; color: #d97706; font-size: 1.3em;">Example 1: E-Commerce Company</h4>
+                    <p style="font-size: 1.1em; line-height: 1.8;">
+                        <strong>Morning:</strong> Check sales dashboard for anomalies. Notice 15% drop in conversion rate yesterday.<br>
+                        <strong>Mid-day:</strong> SQL query reveals checkout page loading slowly. Alert engineering team. Create visualization showing impact.<br>
+                        <strong>Afternoon:</strong> Marketing team requests analysis of email campaign performance. Build report showing 8% click-through rate, segmented by customer demographics.<br>
+                        <strong>End of day:</strong> Present weekly metrics to Product Manager showing which product categories are trending.
+                    </p>
+                </div>
+
+                <div style="background: #e0f2fe; padding: 25px; border-radius: 12px; border-left: 5px solid #06b6d4; margin-bottom: 20px;">
+                    <h4 style="margin-top: 0; color: #0891b2; font-size: 1.3em;">Example 2: SaaS Startup</h4>
+                    <p style="font-size: 1.1em; line-height: 1.8;">
+                        <strong>Task:</strong> CEO asks "Why did we lose 50 customers last month?"<br>
+                        <strong>Your Analysis:</strong> Query user activity data, identify that 80% of churned users never completed onboarding. Create cohort analysis showing users who complete onboarding have 5x higher retention.<br>
+                        <strong>Deliverable:</strong> Dashboard tracking onboarding completion rates + presentation recommending UX improvements.<br>
+                        <strong>Impact:</strong> Product team redesigns onboarding, churn drops 30% next quarter.
+                    </p>
+                </div>
+
+                <div style="background: #f3e8ff; padding: 25px; border-radius: 12px; border-left: 5px solid #ec4899;">
+                    <h4 style="margin-top: 0; color: #db2777; font-size: 1.3em;">Example 3: Retail Bank</h4>
+                    <p style="font-size: 1.1em; line-height: 1.8;">
+                        <strong>Weekly Report:</strong> Analyze credit card transaction volumes, fraud rates, and customer complaints.<br>
+                        <strong>Discovery:</strong> Notice spike in fraud cases from specific merchant category. Investigate and find compromised payment terminal.<br>
+                        <strong>Ad-hoc Analysis:</strong> Marketing wants to launch campaign for mortgage products. Segment customers by income, age, and existing products to identify best targets.<br>
+                        <strong>Stakeholders:</strong> Present findings to Risk Manager, Marketing Director, and VP of Operations.
+                    </p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.15em; margin-top: 30px; padding: 20px; background: #dbeafe; border-radius: 10px; color: #1e40af;">
+                <strong>💼 Bottom Line:</strong> Data Analysts are storytellers who use data to answer "what happened?" and "why?" - turning numbers into narratives that drive business action!
+            </p>
+        </div>
+
+        <!-- Slide 9 -->
+        <div class="slide">
+            <h1>Understanding Types of Data</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                Before analyzing data, you must understand what type of data you're working with
+            </p>
+
+            <!-- Structured vs Unstructured -->
+            <div style="margin-bottom: 40px;">
+                <h2 style="text-align: center; margin-bottom: 30px;">📊 By Structure</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #10b981;">
+                        <h3 style="margin-top: 0; color: #059669;">🗂️ Structured Data</h3>
+                        <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Definition:</strong> Highly organized data that fits neatly into tables with rows and columns</p>
+                        <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Characteristics:</strong></p>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>Fixed schema/format</li>
+                            <li>Easy to search and analyze</li>
+                            <li>Can use SQL queries</li>
+                            <li>~20% of all data</li>
+                        </ul>
+                        <p style="font-size: 1.1em; margin-top: 15px;"><strong>Examples:</strong></p>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>Relational databases (MySQL, PostgreSQL)</li>
+                            <li>Excel spreadsheets</li>
+                            <li>CSV files</li>
+                            <li>Transaction records, CRM data</li>
+                        </ul>
+                    </div>
+
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #f59e0b;">
+                        <h3 style="margin-top: 0; color: #d97706;">📦 Unstructured Data</h3>
+                        <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Definition:</strong> Data without a predefined format or organization</p>
+                        <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Characteristics:</strong></p>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>No fixed schema</li>
+                            <li>Harder to analyze</li>
+                            <li>Requires special tools (NLP, computer vision)</li>
+                            <li>~80% of all data</li>
+                        </ul>
+                        <p style="font-size: 1.1em; margin-top: 15px;"><strong>Examples:</strong></p>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>Text documents, emails</li>
+                            <li>Images, videos, audio files</li>
+                            <li>Social media posts</li>
+                            <li>Log files, sensor data</li>
+                        </ul>
+                    </div>
+                </div>
+                <div style="background: #e0f2fe; padding: 20px; border-radius: 12px; margin-top: 20px; text-align: center;">
+                    <p style="font-size: 1.1em; color: #0891b2; margin: 0;"><strong>💡 Semi-Structured Data:</strong> JSON, XML, NoSQL databases - Has some structure but more flexible than tables</p>
+                </div>
+            </div>
+
+            <!-- Quantitative vs Qualitative -->
+            <div style="margin-bottom: 40px;">
+                <h2 style="text-align: center; margin-bottom: 30px;">🔢 By Nature</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                        <h3 style="margin-top: 0; color: #7c3aed;">🔢 Quantitative Data (Numerical)</h3>
+                        <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Definition:</strong> Data that can be measured and expressed numerically</p>
+
+                        <div style="margin: 20px 0; padding: 15px; background: #f3e8ff; border-radius: 8px;">
+                            <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Discrete Data:</strong> Countable, whole numbers</p>
+                            <p style="font-size: 1em; margin: 0;">Examples: Number of customers (5, 10, 100), Order count, Website visits</p>
+                        </div>
+
+                        <div style="margin: 20px 0; padding: 15px; background: #f3e8ff; border-radius: 8px;">
+                            <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Continuous Data:</strong> Measurable, can have decimals</p>
+                            <p style="font-size: 1em; margin: 0;">Examples: Temperature (23.5°C), Weight (68.4 kg), Revenue ($1,234.56)</p>
+                        </div>
+
+                        <p style="font-size: 1.05em; margin-top: 15px;"><strong>Analysis Methods:</strong> Mean, median, standard deviation, correlation, regression</p>
+                    </div>
+
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #ec4899;">
+                        <h3 style="margin-top: 0; color: #db2777;">💬 Qualitative Data (Categorical)</h3>
+                        <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>Definition:</strong> Data that describes qualities or characteristics</p>
+
+                        <div style="margin: 20px 0; padding: 15px; background: #fce7f3; border-radius: 8px;">
+                            <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Nominal Data:</strong> Categories with no order</p>
+                            <p style="font-size: 1em; margin: 0;">Examples: Gender (Male/Female), Colors (Red/Blue/Green), Product categories</p>
+                        </div>
+
+                        <div style="margin: 20px 0; padding: 15px; background: #fce7f3; border-radius: 8px;">
+                            <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Ordinal Data:</strong> Categories with meaningful order</p>
+                            <p style="font-size: 1em; margin: 0;">Examples: Ratings (1-5 stars), Education level (High School < Bachelor < Master), Size (S, M, L, XL)</p>
+                        </div>
+
+                        <p style="font-size: 1.05em; margin-top: 15px;"><strong>Analysis Methods:</strong> Mode, frequency tables, chi-square test, cross-tabulation</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.15em; margin-top: 30px; padding: 20px; background: #fef3c7; border-radius: 10px; color: #92400e;">
+                <strong>🎯 Key Insight:</strong> The type of data determines which analytical methods and visualizations you can use. Always identify your data type first!
+            </p>
+        </div>
+    </div>
+
+    <div class="slide-counter">
+        <span id="current-slide">1</span> / <span id="total-slides">9</span>
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" id="prev-btn" onclick="previousSlide()">← Previous</button>
+        <button class="nav-btn" id="next-btn" onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
