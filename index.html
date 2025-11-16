@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interactive Presentation</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
     <div class="presentation-container">
@@ -507,10 +508,1105 @@
                 <strong>🎯 Key Insight:</strong> The type of data determines which analytical methods and visualizations you can use. Always identify your data type first!
             </p>
         </div>
+
+        <!-- Slide 10 -->
+        <div class="slide">
+            <h1>Installing Python: Getting Started</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                Setting up your Data Science environment the easy way
+            </p>
+
+            <div style="background: linear-gradient(135deg, #306998 0%, #FFD43B 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 35px;">
+                <h3 style="margin-top: 0; color: white;">🐍 Why Python for Data Science?</h3>
+                <p style="font-size: 1.2em; line-height: 1.8;">
+                    Python is the most popular language for Data Science due to its simplicity, extensive libraries (Pandas, NumPy, Scikit-learn), and massive community support. Before we can start coding, we need to install Python on our machine.
+                </p>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 30px;">📥 Installation Methods</h2>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 35px;">
+                <!-- Traditional Method -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #94a3b8;">
+                    <h3 style="margin-top: 0; color: #475569;">🔧 Traditional Installation</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Method:</strong> Download from python.org</p>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Pros:</strong></p>
+                    <ul style="font-size: 1em; line-height: 1.8;">
+                        <li>Lightweight installation</li>
+                        <li>Official Python distribution</li>
+                        <li>Good for simple projects</li>
+                    </ul>
+                    <p style="font-size: 1.05em; margin-top: 15px;"><strong>Cons:</strong></p>
+                    <ul style="font-size: 1em; line-height: 1.8;">
+                        <li>Manual library management</li>
+                        <li>Dependency conflicts</li>
+                        <li>No built-in environment management</li>
+                        <li>Missing data science tools</li>
+                    </ul>
+                </div>
+
+                <!-- Anaconda Method -->
+                <div style="background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%); padding: 25px; border-radius: 12px; border: 3px solid #10b981; box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <h3 style="margin: 0; color: #059669;">🚀 Anaconda Distribution</h3>
+                        <span style="background: #10b981; color: white; padding: 4px 12px; border-radius: 15px; font-size: 0.8em; font-weight: bold;">RECOMMENDED</span>
+                    </div>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Method:</strong> Download from anaconda.com</p>
+                    <p style="font-size: 1.05em; margin-bottom: 10px;"><strong>Pros:</strong></p>
+                    <ul style="font-size: 1em; line-height: 1.8;">
+                        <li><strong>All-in-one package:</strong> Python + 250+ libraries pre-installed</li>
+                        <li><strong>Conda package manager:</strong> Easy library installation</li>
+                        <li><strong>Virtual environments:</strong> Isolate projects</li>
+                        <li><strong>Jupyter Notebook included</strong></li>
+                        <li><strong>Cross-platform:</strong> Works on Windows, Mac, Linux</li>
+                    </ul>
+                    <p style="font-size: 1.05em; margin-top: 15px; color: #059669; font-weight: bold;">⚡ Perfect for beginners and professionals!</p>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 25px;">📋 Installing Anaconda - Step by Step</h2>
+
+            <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #306998; margin-bottom: 25px;">
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 25px;">
+                    <div style="background: #306998; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">1</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #306998; font-size: 1.2em;">Download Anaconda</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Visit <strong>anaconda.com/download</strong> and download the installer for your operating system (Windows, macOS, or Linux). Choose the latest Python 3.x version.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 25px;">
+                    <div style="background: #306998; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">2</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #306998; font-size: 1.2em;">Run the Installer</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Double-click the downloaded file and follow the installation wizard. <strong>Recommended:</strong> Check "Add Anaconda to my PATH" (Windows) for easier command-line access.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 25px;">
+                    <div style="background: #306998; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">3</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #306998; font-size: 1.2em;">Verify Installation</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 10px;">Open <strong>Anaconda Navigator</strong> (GUI) or terminal/command prompt and type:</p>
+                        <code style="background: #1e293b; color: #10b981; padding: 10px 15px; border-radius: 6px; display: block; font-size: 1.1em;">conda --version</code>
+                        <p style="font-size: 1.05em; margin-top: 10px;">You should see the conda version number.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px;">
+                    <div style="background: #306998; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">4</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #306998; font-size: 1.2em;">Start Coding!</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Launch <strong>Jupyter Notebook</strong> from Anaconda Navigator or type <code style="background: #1e293b; color: #FFD43B; padding: 3px 8px; border-radius: 4px;">jupyter notebook</code> in terminal to start your data science journey!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #fef3c7; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                <h3 style="margin-top: 0; color: #92400e; text-align: center;">🎁 What's Included in Anaconda?</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px;">
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>📊 NumPy & Pandas</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Data manipulation</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>📈 Matplotlib & Seaborn</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Visualization</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>🤖 Scikit-learn</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Machine learning</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>📓 Jupyter Notebook</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Interactive coding</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>🔧 Spyder IDE</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Code editor</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.1em; margin: 0;"><strong>📦 250+ Packages</strong></p>
+                        <p style="font-size: 0.95em; color: #78350f; margin: 5px 0;">Ready to use</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; margin-top: 30px; padding: 20px; background: #dbeafe; border-radius: 10px; color: #1e40af;">
+                <strong>🎯 Bottom Line:</strong> Anaconda is the simplest way to install Python for Data Science - one download gives you everything you need to start analyzing data immediately!
+            </p>
+        </div>
+
+        <!-- Slide 11 -->
+        <div class="slide">
+            <h1>Kaggle: The World's Largest Data Science Community</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                Learn, compete, and build your Data Science portfolio
+            </p>
+
+            <div style="background: linear-gradient(135deg, #20BEFF 0%, #1DA1F2 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 35px;">
+                <h3 style="margin-top: 0; color: white;">🏆 What is Kaggle?</h3>
+                <p style="font-size: 1.2em; line-height: 1.8;">
+                    Kaggle is an online platform owned by Google where <strong>data scientists and machine learning practitioners</strong> compete in competitions, share datasets, collaborate on projects, and learn from each other. It's the go-to platform for building practical data science skills and showcasing your expertise.
+                </p>
+                <p style="font-size: 1.15em; margin-top: 20px; background: rgba(255, 255, 255, 0.15); padding: 15px; border-radius: 8px;">
+                    📊 <strong>By the numbers:</strong> 15+ million users | 50,000+ public datasets | 400,000+ notebooks | $1M+ in prize money
+                </p>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 30px;">🎯 What Can You Do on Kaggle?</h2>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 35px;">
+                <!-- Competitions -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #ef4444;">
+                    <h3 style="margin-top: 0; color: #dc2626;">🏅 Competitions</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Compete to solve real-world problems</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.9;">
+                        <li><strong>Featured Competitions:</strong> Hosted by companies (Google, Netflix, Airbnb) with prize money ($10k-$1M)</li>
+                        <li><strong>Research Competitions:</strong> Tackle cutting-edge ML problems</li>
+                        <li><strong>Getting Started:</strong> Beginner-friendly competitions to learn (Titanic survival, House prices)</li>
+                        <li><strong>Playground:</strong> Practice competitions with synthetic data</li>
+                    </ul>
+                    <p style="font-size: 1.05em; color: #dc2626; font-weight: bold; margin-top: 15px;">🎖️ Win competitions to gain recognition and job opportunities!</p>
+                </div>
+
+                <!-- Datasets -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">📊 Datasets</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Access thousands of free datasets</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.9;">
+                        <li><strong>50,000+ public datasets</strong> on every topic imaginable</li>
+                        <li>Finance, healthcare, sports, climate, social media, and more</li>
+                        <li>Upload your own datasets to share with the community</li>
+                        <li>Clean, documented, and ready to analyze</li>
+                    </ul>
+                    <p style="font-size: 1.05em; margin-top: 15px;"><strong>Examples:</strong> COVID-19 data, Netflix shows, cryptocurrency prices, FIFA player stats</p>
+                </div>
+
+                <!-- Notebooks -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">📓 Notebooks (Code)</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Learn from 400,000+ shared notebooks</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.9;">
+                        <li><strong>Free Jupyter notebooks</strong> running in the cloud (no setup needed!)</li>
+                        <li>Learn from top data scientists' solutions and approaches</li>
+                        <li>Fork notebooks and experiment with your own ideas</li>
+                        <li><strong>Free GPU & TPU access</strong> for training models</li>
+                    </ul>
+                    <p style="font-size: 1.05em; color: #059669; font-weight: bold; margin-top: 15px;">💡 Best way to learn: Study top-voted notebooks!</p>
+                </div>
+
+                <!-- Courses -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #f59e0b;">
+                    <h3 style="margin-top: 0; color: #d97706;">🎓 Courses</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Free micro-courses to build skills</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.9;">
+                        <li>Python, Pandas, Data Visualization</li>
+                        <li>Intro to Machine Learning, Deep Learning</li>
+                        <li>SQL, Feature Engineering, NLP</li>
+                        <li>Hands-on exercises with immediate feedback</li>
+                    </ul>
+                    <p style="font-size: 1.05em; margin-top: 15px;"><strong>Duration:</strong> 2-4 hours per course | <strong>100% Free</strong> with certificates</p>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 25px;">🚀 Why Use Kaggle?</h2>
+
+            <div style="margin-bottom: 30px;">
+                <div style="background: #fef3c7; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #92400e;">💼 Build Your Portfolio</h3>
+                    <p style="font-size: 1.15em; line-height: 1.8;">
+                        <strong>Your Kaggle profile is a living resume.</strong> Recruiters and hiring managers look at Kaggle profiles to assess practical skills. Earning medals (bronze, silver, gold, grandmaster) demonstrates real expertise and dedication. Many data scientists have landed jobs because of their Kaggle achievements.
+                    </p>
+                </div>
+
+                <div style="background: #dbeafe; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #1e40af;">🧠 Learn by Doing</h3>
+                    <p style="font-size: 1.15em; line-height: 1.8;">
+                        <strong>Real datasets, real problems.</strong> Unlike textbooks, Kaggle gives you messy, real-world data to work with. You'll learn data cleaning, feature engineering, model selection, and hyperparameter tuning - skills that directly transfer to the job. The discussion forums and notebooks provide a goldmine of learning resources.
+                    </p>
+                </div>
+
+                <div style="background: #f3e8ff; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">🤝 Join a Global Community</h3>
+                    <p style="font-size: 1.15em; line-height: 1.8;">
+                        <strong>Connect with 15 million+ data enthusiasts.</strong> Ask questions, get feedback on your code, collaborate on projects, and stay updated on the latest techniques. The community is incredibly helpful and supportive, especially for beginners. Many lifelong professional connections start on Kaggle.
+                    </p>
+                </div>
+
+                <div style="background: #e0f2fe; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="margin-top: 0; color: #0891b2;">💰 Win Prize Money & Recognition</h3>
+                    <p style="font-size: 1.15em; line-height: 1.8;">
+                        <strong>Competitions offer serious rewards.</strong> While beginners start with learning competitions, advanced practitioners can win $10,000-$1,000,000 in prize money. Even if you don't win, top finishes earn you medals and street cred in the data science community. Companies actively recruit top Kagglers.
+                    </p>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 25px;">🎯 Getting Started on Kaggle</h2>
+
+            <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #20BEFF; margin-bottom: 25px;">
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #20BEFF; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">1</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #20BEFF; font-size: 1.2em;">Create a Free Account</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Visit <strong>kaggle.com</strong> and sign up with Google/email. Your account gives you access to everything - competitions, datasets, notebooks, and free compute resources.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #20BEFF; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">2</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #20BEFF; font-size: 1.2em;">Take a Free Course</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Start with "Intro to Python" or "Intro to Machine Learning" - these 4-hour courses give you the basics with hands-on exercises.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #20BEFF; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">3</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #20BEFF; font-size: 1.2em;">Join the Titanic Competition</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">The "Titanic - Machine Learning from Disaster" competition is the perfect beginner project. Predict passenger survival using ML. Study top notebooks to learn winning strategies.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px;">
+                    <div style="background: #20BEFF; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">4</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #20BEFF; font-size: 1.2em;">Explore & Share Notebooks</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Browse public notebooks, fork them, experiment, and share your own work. Get feedback from the community and upvote helpful notebooks you find.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; margin-top: 30px; padding: 20px; background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%); border-radius: 10px; color: #1e40af; border: 2px solid #20BEFF;">
+                <strong>🎯 Pro Tip:</strong> Kaggle is not just a competition platform - it's your free gym for data science skills. Spend 1-2 hours per week on Kaggle to continuously improve and stay sharp!
+            </p>
+        </div>
+
+        <!-- Slide 12 -->
+        <div class="slide">
+            <h1>Practice Dataset: Meetup Events Data</h1>
+
+            <div style="background: rgba(239, 64, 53, 0.1); padding: 20px; border-radius: 12px; margin-bottom: 30px; border: 2px solid #EF4035; text-align: center;">
+                <p style="font-size: 1.3em; margin: 0; font-weight: bold; color: #EF4035;">🔗 Dataset Link:</p>
+                <p style="font-size: 1.2em; margin: 10px 0 0 0;">
+                    <a href="https://www.kaggle.com/datasets/prashdash112/meetup-events-data" target="_blank" style="color: #EF4035; text-decoration: underline; font-weight: bold;">kaggle.com/datasets/prashdash112/meetup-events-data</a>
+                </p>
+            </div>
+
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 40px; font-style: italic; text-align: center;">
+                Real-world event data to practice your data science skills
+            </p>
+
+            <div style="background: linear-gradient(135deg, #EF4035 0%, #F64060 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 35px;">
+                <h3 style="margin-top: 0; color: white;">📊 About This Dataset</h3>
+                <p style="font-size: 1.2em; line-height: 1.8;">
+                    The <strong>Meetup Events Dataset</strong> contains real event data scraped from Meetup.com, focusing on <strong>technology and business meetups</strong>. This is perfect for practicing data analysis, building recommendation systems, or developing event planning applications.
+                </p>
+                <div style="background: rgba(255, 255, 255, 0.2); padding: 15px; border-radius: 8px; margin-top: 20px; text-align: center;">
+                    <p style="font-size: 1.1em; margin: 0; font-weight: bold;">🔗 Dataset Link:</p>
+                    <p style="font-size: 1.15em; margin: 10px 0 0 0;">
+                        <a href="https://www.kaggle.com/datasets/prashdash112/meetup-events-data" target="_blank" style="color: white; text-decoration: underline;">kaggle.com/datasets/prashdash112/meetup-events-data</a>
+                    </p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px; background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 8px;">
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.4em; font-weight: bold; margin: 0;">40 KB</p>
+                        <p style="font-size: 0.95em; margin: 5px 0;">File Size</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.4em; font-weight: bold; margin: 0;">8 Columns</p>
+                        <p style="font-size: 0.95em; margin: 5px 0;">Data Features</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <p style="font-size: 1.4em; font-weight: bold; margin: 0;">FREE</p>
+                        <p style="font-size: 0.95em; margin: 5px 0;">Public Domain</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 30px;">📋 Dataset Structure</h2>
+
+            <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #EF4035; margin-bottom: 35px;">
+                <h3 style="margin-top: 0; color: #EF4035;">Data Columns (8 Features)</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">📅 Date</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Event occurrence date - When the event is scheduled to happen</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">📍 State</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Geographic location - Where the event takes place</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">🏷️ Category</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Event classification - Type/topic of the event (tech, business, etc.)</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">⏰ Time</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Event start time - When the event begins</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">👥 Groupname</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Event organizer - Name of the organizing group/company</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">📌 Name</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Event title - The name/headline of the event</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">🔗 Links</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Registration URL - Link to book/register for the event</p>
+                    </div>
+
+                    <div style="background: white; padding: 20px; border-radius: 8px; border: 2px solid #fee2e2;">
+                        <h4 style="margin-top: 0; color: #dc2626;">🎫 Attendee</h4>
+                        <p style="font-size: 1.05em; margin: 0;">Expected participant count - Number of people planning to attend</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 25px;">💡 What Can You Build With This Data?</h2>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 35px;">
+                <!-- Project Idea 1 -->
+                <div style="background: #fef3c7; padding: 25px; border-radius: 12px; border-left: 5px solid #f59e0b;">
+                    <h3 style="margin-top: 0; color: #d97706;">📈 Event Analytics Dashboard</h3>
+                    <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 15px;"><strong>Analyze patterns in event data:</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Most popular event categories</li>
+                        <li>Peak event times and days</li>
+                        <li>Geographic distribution of events</li>
+                        <li>Average attendance by category</li>
+                        <li>Organizer activity analysis</li>
+                    </ul>
+                </div>
+
+                <!-- Project Idea 2 -->
+                <div style="background: #dbeafe; padding: 25px; border-radius: 12px; border-left: 5px solid #3b82f6;">
+                    <h3 style="margin-top: 0; color: #1e40af;">🤖 Event Recommendation System</h3>
+                    <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 15px;"><strong>Build ML models to recommend events:</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Suggest similar events by category</li>
+                        <li>Predict event popularity</li>
+                        <li>Recommend events by location</li>
+                        <li>Time-based recommendations</li>
+                        <li>Personalized suggestions</li>
+                    </ul>
+                </div>
+
+                <!-- Project Idea 3 -->
+                <div style="background: #f3e8ff; padding: 25px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                    <h3 style="margin-top: 0; color: #7c3aed;">📱 Event Planning App Prototype</h3>
+                    <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 15px;"><strong>Use as sample data for your app:</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Test event listing features</li>
+                        <li>Build search and filter functionality</li>
+                        <li>Create calendar views</li>
+                        <li>Design attendance tracking</li>
+                        <li>Prototype user interface</li>
+                    </ul>
+                </div>
+
+                <!-- Project Idea 4 -->
+                <div style="background: #dcfce7; padding: 25px; border-radius: 12px; border-left: 5px solid #16a34a;">
+                    <h3 style="margin-top: 0; color: #15803d;">🔍 Data Cleaning & EDA Practice</h3>
+                    <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 15px;"><strong>Perfect for learning core skills:</strong></p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Handle missing values</li>
+                        <li>Parse dates and times</li>
+                        <li>Clean text data (event names)</li>
+                        <li>Extract insights with Pandas</li>
+                        <li>Create visualizations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 25px;">🚀 How to Get Started</h2>
+
+            <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #10b981; margin-bottom: 25px;">
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #10b981; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">1</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #059669; font-size: 1.2em;">Visit Kaggle</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Go to: <strong>kaggle.com/datasets/prashdash112/meetup-events-data</strong></p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #10b981; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">2</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #059669; font-size: 1.2em;">Download the Dataset</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Click "Download" button (requires free Kaggle account). File size: ~40 KB (ZIP format)</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: #10b981; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">3</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #059669; font-size: 1.2em;">Load in Python</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8; margin-bottom: 10px;">Use Pandas to read the CSV file:</p>
+                        <code style="background: #1e293b; color: #10b981; padding: 10px 15px; border-radius: 6px; display: block; font-size: 1em;">import pandas as pd<br>df = pd.read_csv('meetup_events.csv')</code>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 20px;">
+                    <div style="background: #10b981; color: white; padding: 8px 20px; border-radius: 50%; font-weight: bold; font-size: 1.2em; min-width: 50px; text-align: center;">4</div>
+                    <div style="flex: 1;">
+                        <h4 style="margin-top: 0; color: #059669; font-size: 1.2em;">Start Analyzing!</h4>
+                        <p style="font-size: 1.1em; line-height: 1.8;">Explore the data, create visualizations, build models, and practice your data science skills!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #fff7ed; padding: 25px; border-radius: 12px; margin-bottom: 20px; border: 2px solid #f59e0b;">
+                <h3 style="margin-top: 0; color: #ea580c; text-align: center;">⚠️ Important Note for Event Planning App Development</h3>
+                <p style="font-size: 1.15em; line-height: 1.8; text-align: center;">
+                    While this dataset is from 2020 and focuses on US-based events, it provides <strong>excellent sample data structure</strong> for building and testing your event planning app. You can use it to develop features, then later replace it with <strong>local Lebanese/Arab event data</strong> you collect yourself or scrape from regional platforms.
+                </p>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; margin-top: 30px; padding: 20px; background: linear-gradient(135deg, #fee2e2 0%, #fce7f3 100%); border-radius: 10px; color: #be123c; border: 2px solid #EF4035;">
+                <strong>🎯 Pro Tip:</strong> Start with this dataset to build your app's core functionality. Once working, you can easily swap in your own data from Lebanese/Arab event sources. The data structure will be similar!
+            </p>
+        </div>
+
+        <!-- Slide 13: Mean (Average) -->
+        <div class="slide">
+            <h1>Statistical Measures: Mean (Average)</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 30px; font-style: italic; text-align: center;">
+                The most commonly used measure of central tendency
+            </p>
+
+            <div style="background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: white; padding: 25px; border-radius: 12px; margin-bottom: 30px;">
+                <h3 style="margin-top: 0; color: white;">📐 What is the Mean?</h3>
+                <p style="font-size: 1.15em; line-height: 1.8;">
+                    The <strong>mean</strong> (or average) is the sum of all values divided by the number of values. It represents the "typical" value in a dataset.
+                </p>
+                <div style="background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 8px; margin-top: 20px; text-align: center;">
+                    <p style="font-size: 1.3em; font-weight: bold; margin: 0;">Formula: Mean = (Sum of all values) / (Number of values)</p>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 30px;">
+                <!-- Example -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #3b82f6;">
+                    <h3 style="margin-top: 0; color: #1d4ed8;">📊 Example: Student Test Scores</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;">Five students took a test. Their scores are:</p>
+                    <div style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <p style="font-size: 1.3em; font-weight: bold; text-align: center; margin: 0; color: #1d4ed8;">85, 90, 78, 92, 88</p>
+                    </div>
+                    <p style="font-size: 1.1em; margin-bottom: 10px;"><strong>Calculation:</strong></p>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        Mean = (85 + 90 + 78 + 92 + 88) / 5<br>
+                        Mean = 433 / 5<br>
+                        <span style="background: #dbeafe; padding: 5px 10px; border-radius: 4px; font-weight: bold;">Mean = 86.6</span>
+                    </p>
+                    <p style="font-size: 1.05em; margin-top: 15px; color: #1d4ed8;"><strong>Interpretation:</strong> The average test score is 86.6 points.</p>
+                </div>
+
+                <!-- Visualization -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">📈 Visualization</h3>
+                    <div id="meanChart" style="width: 100%; height: 250px;"></div>
+                    <p style="font-size: 1em; margin-top: 15px; text-align: center; color: #059669;">
+                        <strong>Red line shows the mean (86.6)</strong><br>
+                        The mean balances all values
+                    </p>
+                </div>
+            </div>
+
+            <div style="background: #1e293b; padding: 25px; border-radius: 12px; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; color: #60a5fa;">💻 Python Code</h3>
+                <pre style="background: #0f172a; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 0;"><code style="color: #e2e8f0; font-size: 1em; font-family: 'Courier New', monospace;">import numpy as np
+
+# Student test scores
+scores = [85, 90, 78, 92, 88]
+
+# Calculate mean
+mean_score = np.mean(scores)
+
+print(f"Scores: {scores}")
+print(f"Mean: {mean_score}")
+
+# Output:
+# Scores: [85, 90, 78, 92, 88]
+# Mean: 86.6</code></pre>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div style="background: #dcfce7; padding: 20px; border-radius: 12px; border-left: 5px solid #16a34a;">
+                    <h4 style="margin-top: 0; color: #15803d;">✅ When to Use Mean</h4>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Data is normally distributed</li>
+                        <li>No extreme outliers</li>
+                        <li>Continuous numerical data</li>
+                        <li>Need to use all data points</li>
+                    </ul>
+                </div>
+
+                <div style="background: #fee2e2; padding: 20px; border-radius: 12px; border-left: 5px solid #dc2626;">
+                    <h4 style="margin-top: 0; color: #dc2626;">⚠️ Limitations</h4>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Sensitive to outliers</li>
+                        <li>Can be misleading with skewed data</li>
+                        <li>May not represent typical value</li>
+                        <li>Doesn't show data spread</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Median -->
+        <div class="slide">
+            <h1>Statistical Measures: Median</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 30px; font-style: italic; text-align: center;">
+                The middle value that divides your data in half
+            </p>
+
+            <div style="background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: white; padding: 25px; border-radius: 12px; margin-bottom: 30px;">
+                <h3 style="margin-top: 0; color: white;">📍 What is the Median?</h3>
+                <p style="font-size: 1.15em; line-height: 1.8;">
+                    The <strong>median</strong> is the middle value when data is arranged in order. 50% of values are below it, 50% are above it. It's <strong>resistant to outliers</strong>.
+                </p>
+                <div style="background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 8px; margin-top: 20px;">
+                    <p style="font-size: 1.2em; margin: 0;"><strong>How to find it:</strong></p>
+                    <p style="font-size: 1.1em; margin: 10px 0 0 0;">
+                        1. Sort values in order<br>
+                        2. If odd number: take middle value<br>
+                        3. If even number: average the two middle values
+                    </p>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 30px;">
+                <!-- Example 1: Odd number of values -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #8b5cf6;">
+                    <h3 style="margin-top: 0; color: #6d28d9;">📊 Example 1: House Prices (Odd)</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;">7 houses sold in a neighborhood:</p>
+                    <div style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <p style="font-size: 1.1em; margin: 0;">Original: $200k, $250k, $180k, $220k, $300k, $195k, $1.2M</p>
+                        <p style="font-size: 1.1em; margin: 10px 0 0 0; color: #6d28d9;"><strong>Sorted: $180k, $195k, $200k, <span style="background: #f3e8ff; padding: 3px 8px; border-radius: 4px;">$220k</span>, $250k, $300k, $1.2M</strong></p>
+                    </div>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Median = $220k</strong> (middle value)<br>
+                        <strong>Mean = $363k</strong> (distorted by $1.2M outlier)
+                    </p>
+                    <p style="font-size: 1.05em; margin-top: 15px; color: #6d28d9;"><strong>Why median is better here:</strong> The $1.2M mansion skews the mean, but median represents typical house price.</p>
+                </div>
+
+                <!-- Example 2: Even number of values -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">📊 Example 2: Employee Ages (Even)</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;">6 employees at a startup:</p>
+                    <div style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <p style="font-size: 1.1em; margin: 0;">Original: 28, 32, 25, 30, 35, 27</p>
+                        <p style="font-size: 1.1em; margin: 10px 0 0 0; color: #059669;"><strong>Sorted: 25, 27, <span style="background: #dcfce7; padding: 3px 8px; border-radius: 4px;">28, 30</span>, 32, 35</strong></p>
+                    </div>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Two middle values:</strong> 28 and 30<br>
+                        <strong>Median = (28 + 30) / 2 = 29</strong>
+                    </p>
+                    <p style="font-size: 1.05em; margin-top: 15px; color: #059669;"><strong>Interpretation:</strong> Half the employees are younger than 29, half are older.</p>
+                </div>
+            </div>
+
+            <div style="background: #1e293b; padding: 25px; border-radius: 12px; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; color: #a78bfa;">💻 Python Code</h3>
+                <pre style="background: #0f172a; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 0;"><code style="color: #e2e8f0; font-size: 1em; font-family: 'Courier New', monospace;">import numpy as np
+
+# House prices (in thousands)
+house_prices = [200, 250, 180, 220, 300, 195, 1200]
+
+# Employee ages
+ages = [28, 32, 25, 30, 35, 27]
+
+# Calculate median
+median_price = np.median(house_prices)
+mean_price = np.mean(house_prices)
+median_age = np.median(ages)
+
+print(f"House Prices Median: ${median_price}k")
+print(f"House Prices Mean: ${mean_price:.1f}k")
+print(f"Employee Ages Median: {median_age} years")
+
+# Output:
+# House Prices Median: $220.0k
+# House Prices Mean: $363.6k
+# Employee Ages Median: 29.0 years</code></pre>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div style="background: #dcfce7; padding: 20px; border-radius: 12px; border-left: 5px solid #16a34a;">
+                    <h4 style="margin-top: 0; color: #15803d;">✅ When to Use Median</h4>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Data has outliers</li>
+                        <li>Skewed distributions</li>
+                        <li>Income/salary data</li>
+                        <li>Real estate prices</li>
+                        <li>Need robust measure</li>
+                    </ul>
+                </div>
+
+                <div style="background: #dbeafe; padding: 20px; border-radius: 12px; border-left: 5px solid #3b82f6;">
+                    <h4 style="margin-top: 0; color: #1d4ed8;">💡 Key Insight</h4>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Median vs Mean:</strong> In the house price example, median ($220k) better represents what most people pay, while mean ($363k) is inflated by one expensive property. Always check both!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: Standard Deviation -->
+        <div class="slide">
+            <h1>Statistical Measures: Standard Deviation</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 30px; font-style: italic; text-align: center;">
+                Measuring how spread out your data is
+            </p>
+
+            <div style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: white; padding: 25px; border-radius: 12px; margin-bottom: 30px;">
+                <h3 style="margin-top: 0; color: white;">📏 What is Standard Deviation?</h3>
+                <p style="font-size: 1.15em; line-height: 1.8;">
+                    <strong>Standard deviation</strong> measures how spread out numbers are from their average (mean). A <strong>low standard deviation</strong> means values are close to the mean. A <strong>high standard deviation</strong> means values are spread out.
+                </p>
+                <div style="background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 8px; margin-top: 20px;">
+                    <p style="font-size: 1.2em; margin: 0;"><strong>Think of it as:</strong> How much do values typically differ from the average?</p>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 30px;">
+                <!-- Example: Low Standard Deviation -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #10b981;">
+                    <h3 style="margin-top: 0; color: #059669;">📊 Low Standard Deviation</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Factory A - Consistent Products:</strong></p>
+                    <div style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <p style="font-size: 1.2em; font-weight: bold; margin: 0; color: #059669;">Product weights: 100g, 101g, 99g, 100g, 100g</p>
+                    </div>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Mean:</strong> 100g<br>
+                        <strong>Standard Deviation:</strong> 0.7g
+                    </p>
+                    <div id="lowStdChart" style="width: 100%; height: 150px; margin-top: 15px;"></div>
+                    <p style="font-size: 1.05em; margin-top: 10px; color: #059669;"><strong>Interpretation:</strong> Very consistent! All products are nearly the same weight.</p>
+                </div>
+
+                <!-- Example: High Standard Deviation -->
+                <div style="background: #f8fafc; padding: 25px; border-radius: 12px; border-left: 5px solid #ef4444;">
+                    <h3 style="margin-top: 0; color: #dc2626;">📊 High Standard Deviation</h3>
+                    <p style="font-size: 1.1em; margin-bottom: 15px;"><strong>Factory B - Inconsistent Products:</strong></p>
+                    <div style="background: white; padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <p style="font-size: 1.2em; font-weight: bold; margin: 0; color: #dc2626;">Product weights: 85g, 115g, 95g, 110g, 95g</p>
+                    </div>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Mean:</strong> 100g<br>
+                        <strong>Standard Deviation:</strong> 11.4g
+                    </p>
+                    <div id="highStdChart" style="width: 100%; height: 150px; margin-top: 15px;"></div>
+                    <p style="font-size: 1.05em; margin-top: 10px; color: #dc2626;"><strong>Interpretation:</strong> Highly variable! Products vary significantly from target weight.</p>
+                </div>
+            </div>
+
+            <div style="background: #1e293b; padding: 25px; border-radius: 12px; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; color: #fbbf24;">💻 Python Code</h3>
+                <pre style="background: #0f172a; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 0;"><code style="color: #e2e8f0; font-size: 1em; font-family: 'Courier New', monospace;">import numpy as np
+
+# Factory A - Consistent
+factory_a = [100, 101, 99, 100, 100]
+
+# Factory B - Inconsistent
+factory_b = [85, 115, 95, 110, 95]
+
+# Calculate statistics
+mean_a = np.mean(factory_a)
+std_a = np.std(factory_a)
+
+mean_b = np.mean(factory_b)
+std_b = np.std(factory_b)
+
+print(f"Factory A - Mean: {mean_a}g, Std Dev: {std_a:.1f}g")
+print(f"Factory B - Mean: {mean_b}g, Std Dev: {std_b:.1f}g")
+
+# Output:
+# Factory A - Mean: 100.0g, Std Dev: 0.7g
+# Factory B - Mean: 100.0g, Std Dev: 11.4g</code></pre>
+            </div>
+
+            <div style="background: #fef3c7; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                <h3 style="margin-top: 0; color: #92400e; text-align: center;">📐 The 68-95-99.7 Rule (Empirical Rule)</h3>
+                <p style="font-size: 1.1em; line-height: 1.8; text-align: center; margin-bottom: 20px; color: #78350f;">
+                    For <strong>normally distributed data</strong> (bell curve), we can predict where most values will fall:
+                </p>
+                <div id="normalDistChart" style="width: 100%; height: 220px; margin: 20px 0;"></div>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px;">
+                    <div style="text-align: center; background: white; padding: 15px; border-radius: 8px; border: 2px solid #10b981;">
+                        <p style="font-size: 1.4em; font-weight: bold; color: #059669; margin: 0;">68%</p>
+                        <p style="font-size: 1em; margin: 5px 0; font-weight: bold;">±1 Std Dev (σ)</p>
+                        <p style="font-size: 0.9em; margin: 5px 0 0 0; color: #64748b;">Mean ± 1σ</p>
+                    </div>
+                    <div style="text-align: center; background: white; padding: 15px; border-radius: 8px; border: 2px solid #3b82f6;">
+                        <p style="font-size: 1.4em; font-weight: bold; color: #3b82f6; margin: 0;">95%</p>
+                        <p style="font-size: 1em; margin: 5px 0; font-weight: bold;">±2 Std Dev (σ)</p>
+                        <p style="font-size: 0.9em; margin: 5px 0 0 0; color: #64748b;">Mean ± 2σ</p>
+                    </div>
+                    <div style="text-align: center; background: white; padding: 15px; border-radius: 8px; border: 2px solid #8b5cf6;">
+                        <p style="font-size: 1.4em; font-weight: bold; color: #8b5cf6; margin: 0;">99.7%</p>
+                        <p style="font-size: 1em; margin: 5px 0; font-weight: bold;">±3 Std Dev (σ)</p>
+                        <p style="font-size: 0.9em; margin: 5px 0 0 0; color: #64748b;">Mean ± 3σ</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div style="background: #dcfce7; padding: 20px; border-radius: 12px; border-left: 5px solid #16a34a;">
+                    <h4 style="margin-top: 0; color: #15803d;">✅ Use Cases</h4>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li>Quality control</li>
+                        <li>Risk assessment</li>
+                        <li>Comparing variability</li>
+                        <li>Detecting outliers</li>
+                        <li>Finance (volatility)</li>
+                    </ul>
+                </div>
+
+                <div style="background: #dbeafe; padding: 20px; border-radius: 12px; border-left: 5px solid #3b82f6;">
+                    <h4 style="margin-top: 0; color: #1d4ed8;">💡 Key Insight</h4>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        Two datasets can have the <strong>same mean</strong> but very <strong>different standard deviations</strong>. Always check both to understand your data!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 16: The 68-95-99.7 Rule Explained -->
+        <div class="slide">
+            <h1>The 68-95-99.7 Rule: Deep Dive</h1>
+            <p style="font-size: 1.2em; color: #64748b; margin-bottom: 30px; font-style: italic; text-align: center;">
+                Understanding the Empirical Rule with real-world examples
+            </p>
+
+            <div style="background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); color: white; padding: 25px; border-radius: 12px; margin-bottom: 30px;">
+                <h3 style="margin-top: 0; color: white;">🎯 What Does It Mean?</h3>
+                <p style="font-size: 1.15em; line-height: 1.8;">
+                    The <strong>68-95-99.7 Rule</strong> (also called the <strong>Empirical Rule</strong>) tells us that for normally distributed data (bell-shaped curve), <strong>almost all data points</strong> fall within 3 standard deviations of the mean.
+                </p>
+                <p style="font-size: 1.1em; line-height: 1.8; margin-top: 15px; background: rgba(255,255,255,0.15); padding: 15px; border-radius: 8px;">
+                    <strong>Think of it this way:</strong> If you have a bell-shaped curve, you can predict with high confidence where most of your data points will fall just by knowing the mean and standard deviation!
+                </p>
+            </div>
+
+            <!-- Visual Breakdown of the Rule -->
+            <div style="background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%); padding: 30px; border-radius: 12px; margin-bottom: 30px; border: 3px solid #0ea5e9;">
+                <h3 style="margin-top: 0; color: #0c4a6e; text-align: center;">📊 Visual Breakdown of the Bell Curve</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 25px;">
+                    <div style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        <div style="font-size: 3em; margin-bottom: 10px;">68%</div>
+                        <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 10px;">±1σ (sigma)</div>
+                        <div style="font-size: 1em; line-height: 1.6;">
+                            Within <strong>1 standard deviation</strong> from the mean
+                        </div>
+                        <div style="margin-top: 15px; padding: 10px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.95em;">
+                            About <strong>2 out of 3</strong> data points
+                        </div>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); color: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        <div style="font-size: 3em; margin-bottom: 10px;">95%</div>
+                        <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 10px;">±2σ (sigma)</div>
+                        <div style="font-size: 1em; line-height: 1.6;">
+                            Within <strong>2 standard deviations</strong> from the mean
+                        </div>
+                        <div style="margin-top: 15px; padding: 10px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.95em;">
+                            About <strong>19 out of 20</strong> data points
+                        </div>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%); color: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        <div style="font-size: 3em; margin-bottom: 10px;">99.7%</div>
+                        <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 10px;">±3σ (sigma)</div>
+                        <div style="font-size: 1em; line-height: 1.6;">
+                            Within <strong>3 standard deviations</strong> from the mean
+                        </div>
+                        <div style="margin-top: 15px; padding: 10px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.95em;">
+                            <strong>Almost everyone!</strong> Only 0.3% outside
+                        </div>
+                    </div>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-top: 25px; text-align: center; border: 2px dashed #0ea5e9;">
+                    <p style="font-size: 1.15em; color: #0c4a6e; margin: 0;">
+                        <strong>💡 Quick Memory Trick:</strong> "68-95-99.7" = "1-2-3 sigmas away from mean"<br>
+                        <span style="font-size: 0.95em; color: #64748b;">1σ → 68%, 2σ → 95%, 3σ → 99.7%</span>
+                    </p>
+                </div>
+            </div>
+
+            <div style="background: #f8fafc; padding: 30px; border-radius: 12px; border-left: 5px solid #6366f1; margin-bottom: 30px;">
+                <h3 style="margin-top: 0; color: #4f46e5;">📊 Real-World Example: IQ Scores</h3>
+                <p style="font-size: 1.1em; margin-bottom: 20px;">IQ scores follow a normal distribution with:</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                    <div style="background: white; padding: 20px; border-radius: 8px; text-align: center;">
+                        <p style="font-size: 1.4em; font-weight: bold; color: #4f46e5; margin: 0;">Mean (μ) = 100</p>
+                        <p style="font-size: 1em; margin: 5px 0 0 0;">Average IQ score</p>
+                    </div>
+                    <div style="background: white; padding: 20px; border-radius: 8px; text-align: center;">
+                        <p style="font-size: 1.4em; font-weight: bold; color: #4f46e5; margin: 0;">Std Dev (σ) = 15</p>
+                        <p style="font-size: 1em; margin: 5px 0 0 0;">Spread of scores</p>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 25px; border-radius: 8px; margin-top: 20px;">
+                    <h4 style="margin-top: 0; color: #10b981;">✅ 68% of people (±1σ): IQ between 85 and 115</h4>
+                    <p style="font-size: 1.05em; line-height: 1.8; margin-bottom: 20px;">
+                        <strong>Calculation:</strong><br>
+                        • Lower bound: 100 - 15 = <strong>85</strong><br>
+                        • Upper bound: 100 + 15 = <strong>115</strong><br>
+                        <strong>Meaning:</strong> About 68 out of 100 people have IQ scores in this range.
+                    </p>
+
+                    <h4 style="margin-top: 20px; color: #3b82f6;">✅ 95% of people (±2σ): IQ between 70 and 130</h4>
+                    <p style="font-size: 1.05em; line-height: 1.8; margin-bottom: 20px;">
+                        <strong>Calculation:</strong><br>
+                        • Lower bound: 100 - (2 × 15) = 100 - 30 = <strong>70</strong><br>
+                        • Upper bound: 100 + (2 × 15) = 100 + 30 = <strong>130</strong><br>
+                        <strong>Meaning:</strong> About 95 out of 100 people have IQ scores in this range.
+                    </p>
+
+                    <h4 style="margin-top: 20px; color: #8b5cf6;">✅ 99.7% of people (±3σ): IQ between 55 and 145</h4>
+                    <p style="font-size: 1.05em; line-height: 1.8;">
+                        <strong>Calculation:</strong><br>
+                        • Lower bound: 100 - (3 × 15) = 100 - 45 = <strong>55</strong><br>
+                        • Upper bound: 100 + (3 × 15) = 100 + 45 = <strong>145</strong><br>
+                        <strong>Meaning:</strong> Almost everyone (99.7%) has IQ scores in this range. Only 0.3% are outside!
+                    </p>
+                </div>
+            </div>
+
+            <div style="background: #1e293b; padding: 25px; border-radius: 12px; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; color: #a78bfa;">💻 Python Code: Applying the Rule</h3>
+                <pre style="background: #0f172a; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 0;"><code style="color: #e2e8f0; font-size: 1em; font-family: 'Courier New', monospace;">import numpy as np
+from scipy import stats
+
+# IQ scores example
+mean = 100
+std_dev = 15
+
+# Calculate the ranges
+range_1_sigma = (mean - std_dev, mean + std_dev)
+range_2_sigma = (mean - 2*std_dev, mean + 2*std_dev)
+range_3_sigma = (mean - 3*std_dev, mean + 3*std_dev)
+
+print("68% of IQ scores fall between:", range_1_sigma)
+print("95% of IQ scores fall between:", range_2_sigma)
+print("99.7% of IQ scores fall between:", range_3_sigma)
+
+# If someone has IQ of 130, what percentile are they in?
+percentile = stats.norm.cdf(130, mean, std_dev) * 100
+print(f"\nIQ of 130 is at {percentile:.1f}th percentile")
+print(f"This means they score higher than {percentile:.1f}% of people")
+
+# Output:
+# 68% of IQ scores fall between: (85, 115)
+# 95% of IQ scores fall between: (70, 130)
+# 99.7% of IQ scores fall between: (55, 145)
+#
+# IQ of 130 is at 97.7th percentile
+# This means they score higher than 97.7% of people</code></pre>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 25px;">
+                <!-- Another Example: Heights -->
+                <div style="background: #fef3c7; padding: 25px; border-radius: 12px; border-left: 5px solid #f59e0b;">
+                    <h3 style="margin-top: 0; color: #d97706;">📏 Example 2: Adult Male Height</h3>
+                    <p style="font-size: 1.05em; margin-bottom: 15px;">
+                        <strong>Mean:</strong> 175 cm (5'9")<br>
+                        <strong>Std Dev:</strong> 7 cm
+                    </p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li><strong>68%:</strong> 168-182 cm (5'6"-6'0")</li>
+                        <li><strong>95%:</strong> 161-189 cm (5'3"-6'2")</li>
+                        <li><strong>99.7%:</strong> 154-196 cm (5'1"-6'5")</li>
+                    </ul>
+                    <p style="font-size: 1em; margin-top: 15px; color: #d97706;">
+                        <strong>💡 Insight:</strong> If you're 190cm (6'3"), you're taller than ~97.5% of men!
+                    </p>
+                </div>
+
+                <!-- Example: Test Scores -->
+                <div style="background: #e0f2fe; padding: 25px; border-radius: 12px; border-left: 5px solid #0891b2;">
+                    <h3 style="margin-top: 0; color: #0891b2;">📝 Example 3: SAT Scores</h3>
+                    <p style="font-size: 1.05em; margin-bottom: 15px;">
+                        <strong>Mean:</strong> 1050<br>
+                        <strong>Std Dev:</strong> 200
+                    </p>
+                    <ul style="font-size: 1.05em; line-height: 1.8;">
+                        <li><strong>68%:</strong> 850-1250</li>
+                        <li><strong>95%:</strong> 650-1450</li>
+                        <li><strong>99.7%:</strong> 450-1650</li>
+                    </ul>
+                    <p style="font-size: 1em; margin-top: 15px; color: #0891b2;">
+                        <strong>💡 Insight:</strong> A score of 1450+ puts you in the top 2.5%!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Understanding What Being "Outside" Means -->
+            <div style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); padding: 30px; border-radius: 12px; margin-bottom: 25px; border: 3px solid #f59e0b;">
+                <h3 style="margin-top: 0; color: #92400e; text-align: center;">🎯 Understanding Percentiles: Where Do You Stand?</h3>
+                <p style="font-size: 1.1em; color: #78350f; text-align: center; margin-bottom: 25px;">
+                    Let's see what it means to be inside or outside each range using IQ as an example
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;">
+                    <!-- Within 1 sigma -->
+                    <div style="background: white; padding: 20px; border-radius: 10px; border-left: 5px solid #10b981;">
+                        <h4 style="color: #10b981; margin-top: 0; text-align: center;">Within ±1σ (68%)</h4>
+                        <p style="font-size: 1.05em; text-align: center; margin: 15px 0;">
+                            <strong>IQ 85-115</strong>
+                        </p>
+                        <p style="font-size: 0.95em; color: #64748b; line-height: 1.6;">
+                            <strong>This is "normal":</strong><br>
+                            • 68 out of 100 people<br>
+                            • Most of your friends<br>
+                            • Average range<br>
+                            • Nothing unusual
+                        </p>
+                    </div>
+                    <!-- Beyond 2 sigma -->
+                    <div style="background: white; padding: 20px; border-radius: 10px; border-left: 5px solid #f59e0b;">
+                        <h4 style="color: #f59e0b; margin-top: 0; text-align: center;">Beyond ±2σ (5%)</h4>
+                        <p style="font-size: 1.05em; text-align: center; margin: 15px 0;">
+                            <strong>IQ &lt;70 or &gt;130</strong>
+                        </p>
+                        <p style="font-size: 0.95em; color: #64748b; line-height: 1.6;">
+                            <strong>This is "unusual":</strong><br>
+                            • Only 5 out of 100 people<br>
+                            • 1 in 20 chance<br>
+                            • Notably above/below average<br>
+                            • Statistically significant
+                        </p>
+                    </div>
+                    <!-- Beyond 3 sigma -->
+                    <div style="background: white; padding: 20px; border-radius: 10px; border-left: 5px solid #dc2626;">
+                        <h4 style="color: #dc2626; margin-top: 0; text-align: center;">Beyond ±3σ (0.3%)</h4>
+                        <p style="font-size: 1.05em; text-align: center; margin: 15px 0;">
+                            <strong>IQ &lt;55 or &gt;145</strong>
+                        </p>
+                        <p style="font-size: 0.95em; color: #64748b; line-height: 1.6;">
+                            <strong>This is "extremely rare":</strong><br>
+                            • Only 3 out of 1,000 people<br>
+                            • Exceptional case<br>
+                            • Highly unusual<br>
+                            • Often investigated as outlier
+                        </p>
+                    </div>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-top: 20px; text-align: center; border: 2px dashed #f59e0b;">
+                    <p style="font-size: 1.1em; color: #92400e; margin: 0; line-height: 1.7;">
+                        <strong>📊 Pro Tip:</strong> In quality control, if you see values beyond ±3σ, something is probably wrong!<br>
+                        <span style="font-size: 0.95em; color: #78350f;">This is why "3-sigma events" in manufacturing trigger immediate investigation.</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Practical Applications -->
+            <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); padding: 30px; border-radius: 12px; margin-bottom: 25px; border: 3px solid #22c55e;">
+                <h3 style="margin-top: 0; color: #14532d; text-align: center;">🔧 Real-World Applications of the 68-95-99.7 Rule</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                    <div style="background: white; padding: 20px; border-radius: 10px;">
+                        <h4 style="color: #16a34a; margin-top: 0;">🏭 Manufacturing Quality Control</h4>
+                        <p style="font-size: 1em; line-height: 1.7; color: #1f2937;">
+                            <strong>Scenario:</strong> Factory produces bolts. Target diameter = 10mm, σ = 0.1mm
+                        </p>
+                        <ul style="font-size: 0.95em; line-height: 1.8; color: #4b5563;">
+                            <li><strong>68%:</strong> 9.9-10.1mm (acceptable)</li>
+                            <li><strong>95%:</strong> 9.8-10.2mm (still OK)</li>
+                            <li><strong>&gt;3σ:</strong> &lt;9.7mm or &gt;10.3mm → <span style="color: #dc2626; font-weight: bold;">DEFECT!</span></li>
+                        </ul>
+                        <p style="background: #fef2f2; padding: 12px; border-radius: 6px; font-size: 0.95em; color: #991b1b; margin-top: 10px;">
+                            <strong>Action:</strong> If more than 0.3% are defects, stop production and check machine!
+                        </p>
+                    </div>
+                    <div style="background: white; padding: 20px; border-radius: 10px;">
+                        <h4 style="color: #16a34a; margin-top: 0;">🏥 Medical Diagnosis</h4>
+                        <p style="font-size: 1em; line-height: 1.7; color: #1f2937;">
+                            <strong>Scenario:</strong> Blood pressure. Mean = 120mmHg, σ = 10mmHg
+                        </p>
+                        <ul style="font-size: 0.95em; line-height: 1.8; color: #4b5563;">
+                            <li><strong>68%:</strong> 110-130 (normal)</li>
+                            <li><strong>95%:</strong> 100-140 (slightly high/low)</li>
+                            <li><strong>&gt;2σ:</strong> &lt;100 or &gt;140 → <span style="color: #dc2626; font-weight: bold;">See doctor!</span></li>
+                        </ul>
+                        <p style="background: #fef2f2; padding: 12px; border-radius: 6px; font-size: 0.95em; color: #991b1b; margin-top: 10px;">
+                            <strong>Why:</strong> Only 5% of people are outside ±2σ, so it's worth investigating!
+                        </p>
+                    </div>
+                    <div style="background: white; padding: 20px; border-radius: 10px;">
+                        <h4 style="color: #16a34a; margin-top: 0;">📈 Financial Risk Assessment</h4>
+                        <p style="font-size: 1em; line-height: 1.7; color: #1f2937;">
+                            <strong>Scenario:</strong> Daily stock returns. Mean = 0.1%, σ = 2%
+                        </p>
+                        <ul style="font-size: 0.95em; line-height: 1.8; color: #4b5563;">
+                            <li><strong>68%:</strong> -1.9% to +2.1% (typical day)</li>
+                            <li><strong>95%:</strong> -3.9% to +4.1% (volatile day)</li>
+                            <li><strong>&gt;3σ:</strong> &lt;-5.9% or &gt;6.1% → <span style="color: #dc2626; font-weight: bold;">Market crash/boom!</span></li>
+                        </ul>
+                        <p style="background: #fef2f2; padding: 12px; border-radius: 6px; font-size: 0.95em; color: #991b1b; margin-top: 10px;">
+                            <strong>Note:</strong> In reality, financial markets have "fat tails" (more extreme events than normal distribution predicts)
+                        </p>
+                    </div>
+                    <div style="background: white; padding: 20px; border-radius: 10px;">
+                        <h4 style="color: #16a34a; margin-top: 0;">🎯 Sports Performance Analysis</h4>
+                        <p style="font-size: 1em; line-height: 1.7; color: #1f2937;">
+                            <strong>Scenario:</strong> Basketball player's points per game. Mean = 20, σ = 5
+                        </p>
+                        <ul style="font-size: 0.95em; line-height: 1.8; color: #4b5563;">
+                            <li><strong>68%:</strong> 15-25 points (typical game)</li>
+                            <li><strong>95%:</strong> 10-30 points (good/bad night)</li>
+                            <li><strong>&gt;3σ:</strong> &lt;5 or &gt;35 → <span style="color: #16a34a; font-weight: bold;">Career high/low!</span></li>
+                        </ul>
+                        <p style="background: #ecfdf5; padding: 12px; border-radius: 6px; font-size: 0.95em; color: #065f46; margin-top: 10px;">
+                            <strong>Insight:</strong> Scoring 35+ points is extremely rare (0.15% chance) - that's a highlight reel!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #fff7ed; padding: 25px; border-radius: 12px; margin-bottom: 20px; border: 2px solid #f59e0b;">
+                <h3 style="margin-top: 0; color: #ea580c;">⚠️ Important: When to Use This Rule</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
+                    <div>
+                        <h4 style="color: #16a34a; margin-top: 0;">✅ Works Well For:</h4>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>Heights, weights</li>
+                            <li>Test scores (IQ, SAT)</li>
+                            <li>Measurement errors</li>
+                            <li>Manufacturing tolerances</li>
+                            <li>Natural phenomena</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: #dc2626; margin-top: 0;">❌ Doesn't Work For:</h4>
+                        <ul style="font-size: 1.05em; line-height: 1.8;">
+                            <li>Income (right-skewed)</li>
+                            <li>House prices (outliers)</li>
+                            <li>Age at death (left-skewed)</li>
+                            <li>Stock returns (fat tails)</li>
+                            <li>Heavily skewed data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; padding: 20px; background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%); border-radius: 10px; color: #1e40af; border: 2px solid #6366f1;">
+                <strong>🎯 Key Takeaway:</strong> The 68-95-99.7 rule is a powerful shortcut for understanding data spread, but only applies to normally distributed (bell-shaped) data!
+            </p>
+        </div>
     </div>
 
     <div class="slide-counter">
-        <span id="current-slide">1</span> / <span id="total-slides">9</span>
+        <span id="current-slide">1</span> / <span id="total-slides">16</span>
     </div>
 
     <div class="navigation">
@@ -519,5 +1615,282 @@
     </div>
 
     <script src="script.js"></script>
+    <script>
+        // D3.js Visualizations for Statistical Slides
+
+        // Function to create visualizations when slides are shown
+        function createStatisticalCharts() {
+            // Mean Chart - Bar chart with mean line
+            createMeanChart();
+            // Standard Deviation Charts
+            createStdDeviationCharts();
+            // Normal Distribution Chart
+            createNormalDistributionChart();
+        }
+
+        function createMeanChart() {
+            const container = document.getElementById('meanChart');
+            if (!container) return;
+
+            // Clear any existing content
+            container.innerHTML = '';
+
+            const data = [
+                {name: 'Student 1', score: 85},
+                {name: 'Student 2', score: 90},
+                {name: 'Student 3', score: 78},
+                {name: 'Student 4', score: 92},
+                {name: 'Student 5', score: 88}
+            ];
+
+            const mean = 86.6;
+
+            const margin = {top: 20, right: 20, bottom: 40, left: 50};
+            const width = container.offsetWidth - margin.left - margin.right;
+            const height = 250 - margin.top - margin.bottom;
+
+            const svg = d3.select('#meanChart')
+                .append('svg')
+                .attr('width', width + margin.left + margin.right)
+                .attr('height', height + margin.top + margin.bottom)
+                .append('g')
+                .attr('transform', `translate(${margin.left},${margin.top})`);
+
+            const x = d3.scaleBand()
+                .range([0, width])
+                .domain(data.map(d => d.name))
+                .padding(0.2);
+
+            const y = d3.scaleLinear()
+                .domain([0, 100])
+                .range([height, 0]);
+
+            // Add bars
+            svg.selectAll('.bar')
+                .data(data)
+                .enter()
+                .append('rect')
+                .attr('class', 'bar')
+                .attr('x', d => x(d.name))
+                .attr('width', x.bandwidth())
+                .attr('y', d => y(d.score))
+                .attr('height', d => height - y(d.score))
+                .attr('fill', '#3b82f6');
+
+            // Add mean line
+            svg.append('line')
+                .attr('x1', 0)
+                .attr('x2', width)
+                .attr('y1', y(mean))
+                .attr('y2', y(mean))
+                .attr('stroke', '#ef4444')
+                .attr('stroke-width', 3)
+                .attr('stroke-dasharray', '5,5');
+
+            // Add mean label
+            svg.append('text')
+                .attr('x', width - 80)
+                .attr('y', y(mean) - 5)
+                .attr('fill', '#ef4444')
+                .attr('font-weight', 'bold')
+                .text(`Mean: ${mean}`);
+
+            // Add axes
+            svg.append('g')
+                .attr('transform', `translate(0,${height})`)
+                .call(d3.axisBottom(x))
+                .selectAll('text')
+                .attr('font-size', '11px');
+
+            svg.append('g')
+                .call(d3.axisLeft(y));
+
+            // Y-axis label
+            svg.append('text')
+                .attr('transform', 'rotate(-90)')
+                .attr('y', 0 - margin.left)
+                .attr('x', 0 - (height / 2))
+                .attr('dy', '1em')
+                .style('text-anchor', 'middle')
+                .attr('font-size', '12px')
+                .text('Score');
+        }
+
+        function createStdDeviationCharts() {
+            // Low Standard Deviation Chart
+            createStdChart('lowStdChart', [100, 101, 99, 100, 100], '#10b981', 'Low Std Dev (0.7g)');
+            // High Standard Deviation Chart
+            createStdChart('highStdChart', [85, 115, 95, 110, 95], '#ef4444', 'High Std Dev (11.4g)');
+        }
+
+        function createStdChart(containerId, data, color, title) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+
+            container.innerHTML = '';
+
+            const mean = data.reduce((a, b) => a + b, 0) / data.length;
+
+            const margin = {top: 20, right: 20, bottom: 30, left: 40};
+            const width = container.offsetWidth - margin.left - margin.right;
+            const height = 150 - margin.top - margin.bottom;
+
+            const svg = d3.select(`#${containerId}`)
+                .append('svg')
+                .attr('width', width + margin.left + margin.right)
+                .attr('height', height + margin.top + margin.bottom)
+                .append('g')
+                .attr('transform', `translate(${margin.left},${margin.top})`);
+
+            const x = d3.scaleBand()
+                .range([0, width])
+                .domain(data.map((d, i) => `P${i+1}`))
+                .padding(0.3);
+
+            const y = d3.scaleLinear()
+                .domain([Math.min(...data) - 10, Math.max(...data) + 10])
+                .range([height, 0]);
+
+            // Add bars
+            svg.selectAll('.bar')
+                .data(data)
+                .enter()
+                .append('rect')
+                .attr('x', (d, i) => x(`P${i+1}`))
+                .attr('width', x.bandwidth())
+                .attr('y', d => y(d))
+                .attr('height', d => height - y(d))
+                .attr('fill', color);
+
+            // Add mean line
+            svg.append('line')
+                .attr('x1', 0)
+                .attr('x2', width)
+                .attr('y1', y(mean))
+                .attr('y2', y(mean))
+                .attr('stroke', '#1e293b')
+                .attr('stroke-width', 2)
+                .attr('stroke-dasharray', '3,3');
+
+            // Add axes
+            svg.append('g')
+                .attr('transform', `translate(0,${height})`)
+                .call(d3.axisBottom(x))
+                .selectAll('text')
+                .attr('font-size', '10px');
+
+            svg.append('g')
+                .call(d3.axisLeft(y).ticks(5));
+        }
+
+        function createNormalDistributionChart() {
+            const container = document.getElementById('normalDistChart');
+            if (!container) return;
+
+            container.innerHTML = '';
+
+            const margin = {top: 20, right: 20, bottom: 40, left: 40};
+            const width = container.offsetWidth - margin.left - margin.right;
+            const height = 200 - margin.top - margin.bottom;
+
+            const svg = d3.select('#normalDistChart')
+                .append('svg')
+                .attr('width', width + margin.left + margin.right)
+                .attr('height', height + margin.top + margin.bottom)
+                .append('g')
+                .attr('transform', `translate(${margin.left},${margin.top})`);
+
+            // Generate normal distribution data
+            const mean = 0;
+            const stdDev = 1;
+            const points = [];
+
+            for (let x = -4; x <= 4; x += 0.1) {
+                const y = (1 / (stdDev * Math.sqrt(2 * Math.PI))) *
+                         Math.exp(-0.5 * Math.pow((x - mean) / stdDev, 2));
+                points.push({x, y});
+            }
+
+            const x = d3.scaleLinear()
+                .domain([-4, 4])
+                .range([0, width]);
+
+            const y = d3.scaleLinear()
+                .domain([0, d3.max(points, d => d.y)])
+                .range([height, 0]);
+
+            // Create area generator
+            const area = d3.area()
+                .x(d => x(d.x))
+                .y0(height)
+                .y1(d => y(d.y))
+                .curve(d3.curveBasis);
+
+            // Draw normal curve
+            svg.append('path')
+                .datum(points)
+                .attr('fill', 'lightblue')
+                .attr('stroke', '#3b82f6')
+                .attr('stroke-width', 2)
+                .attr('d', area);
+
+            // Add vertical lines for standard deviations
+            [-3, -2, -1, 0, 1, 2, 3].forEach(sd => {
+                svg.append('line')
+                    .attr('x1', x(sd))
+                    .attr('x2', x(sd))
+                    .attr('y1', 0)
+                    .attr('y2', height)
+                    .attr('stroke', sd === 0 ? '#1e293b' : '#94a3b8')
+                    .attr('stroke-width', sd === 0 ? 2 : 1)
+                    .attr('stroke-dasharray', sd === 0 ? '0' : '2,2');
+            });
+
+            // Add labels
+            svg.append('text')
+                .attr('x', x(0))
+                .attr('y', height + 30)
+                .attr('text-anchor', 'middle')
+                .attr('font-size', '11px')
+                .text('μ (mean)');
+
+            [-1, 1].forEach(sd => {
+                svg.append('text')
+                    .attr('x', x(sd))
+                    .attr('y', height + 30)
+                    .attr('text-anchor', 'middle')
+                    .attr('font-size', '10px')
+                    .text(`${sd > 0 ? '+' : ''}${sd}σ`);
+            });
+
+            [-2, 2].forEach(sd => {
+                svg.append('text')
+                    .attr('x', x(sd))
+                    .attr('y', height + 30)
+                    .attr('text-anchor', 'middle')
+                    .attr('font-size', '10px')
+                    .text(`${sd > 0 ? '+' : ''}${sd}σ`);
+            });
+        }
+
+        // Call this function when the page loads or when navigating to stat slides
+        document.addEventListener('DOMContentLoaded', function() {
+            createStatisticalCharts();
+        });
+
+        // Also recreate charts when navigating between slides
+        const originalNextSlide = window.nextSlide;
+        const originalPrevSlide = window.previousSlide;
+
+        window.nextSlide = function() {
+            if (originalNextSlide) originalNextSlide();
+            setTimeout(createStatisticalCharts, 100);
+        };
+
+        window.previousSlide = function() {
+            if (originalPrevSlide) originalPrevSlide();
+            setTimeout(createStatisticalCharts, 100);
+        };
+    </script>
 </body>
 </html>
